@@ -1,0 +1,7 @@
+@use 'custom';
+
+@use 'component/typography.scss';
+@use 'sections/home.scss';
+
+// Import Bootstrap 5
+@import "../../node_modules/bootstrap/scss/bootstrap.scss";
